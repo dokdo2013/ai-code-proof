@@ -24,3 +24,9 @@ node build.mjs            # dist/ 생성
 ```
 
 `dist/`는 Cloudflare Pages(`ai-code-proof`)에 그대로 배포됩니다.
+
+## Pro Verification Report Kit ($15)
+
+Turn a free scan into an investor- or client-ready AI-authorship evidence report: 7-section template, score interpretation table, honest-limits wording, badge workflow.
+
+https://slateindex.gumroad.com/l/ai-code-proof-pro-kit
