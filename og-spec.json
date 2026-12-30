@@ -1,0 +1,17 @@
+{
+  "width": 1200,
+  "height": 630,
+  "brand": "emerald",
+  "theme": "dark",
+  "kicker": "AI Code Proof",
+  "badge": "100% 브라우저 로컬 · 무료",
+  "title": "이 저장소, AI로 쓰였을까?",
+  "titleSize": 52,
+  "stats": [
+    { "label": "커밋 서명", "value": "Co-Authored-By", "note": "Claude · Copilot · Cursor 탐지", "highlight": true },
+    { "label": "도구 설정 파일", "value": ".cursorrules 등", "note": "CLAUDE.md · copilot-instructions" },
+    { "label": "결과", "value": "0~100점 + 배지", "note": "README용 SVG 배지 즉시 생성" }
+  ],
+  "footerLeft": "GitHub 공개 데이터 · 증거 기반 추정",
+  "footerRight": "aicode.haenu.com"
+}
