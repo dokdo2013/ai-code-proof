@@ -99,6 +99,11 @@ ${FAQ.map(([q, a]) => `<h3>${esc(q)}</h3><p class="muted">${esc(a)}</p>`).join('
 <tr><td>Fluvius AI 코드 감사</td><td>$1,900</td><td>사람이 검토하는 AI 코드 감사(해외)</td></tr>
 </table>
 <p class="note">가격은 2026-12-30 기준 공개 정보입니다.</p>
+
+<h2>스캔 결과를 제출용 리포트로 — Pro 리포트 키트</h2>
+<p class="muted">무료 스캔은 화면에서만 보입니다. 인수·투자 실사, 고객·조달 제출에 쓸 <b>7절 검증 리포트 템플릿</b>(범위·점수·커밋 증거·구조 증거·한계·재현·해석표·제출 문구)을 $15에 받을 수 있습니다.</p>
+<p><a class="primary" href="https://slateindex.gumroad.com/l/ai-code-proof-pro-kit" target="_blank" rel="noopener">Pro 리포트 키트 보기 ($15)</a></p>
+<p class="note">무료 스캔 기능은 그대로 무료입니다. 키트는 리포트 서식과 해석 가이드 문서입니다.</p>
 </div></main>
 <footer><div class="wrap">AI Code Proof · 커밋 증거 기반 AI 흔적 검증 · <a href="/privacy/">개인정보·약관</a> · 데이터 출처: GitHub 공개 API</div></footer>
 </body></html>`;
